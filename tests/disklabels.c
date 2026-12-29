@@ -1,4 +1,4 @@
-/* Build with -I/path/to/a4091-software for the driver's legacy.h. */
+/* Build with m68k-amigaos-gcc -Os -mcrt=nix20 and run under vamos. */
 #include <assert.h>
 #include <stdint.h>
 #include <string.h>

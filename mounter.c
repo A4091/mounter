@@ -67,6 +67,7 @@
 #include "romfile.h"
 #endif
 #ifdef DISKLABELS
+#include <machine/endian.h>
 #include "legacy.h"
 #endif
 

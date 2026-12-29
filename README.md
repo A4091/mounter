@@ -232,7 +232,7 @@ on a standard autoconfig chain. This requires the driver to provide the
 
 * `A4091`: Build for `a4091.device`. Uses the driver's own geometry function,
   enables `printf` output, and waits for drives that are not ready yet.
-* `DISKLABELS`: Enable MBR and GPT support. Requires `legacy.h`.
+* `DISKLABELS`: Enable MBR and GPT support.
 * `NO_CONFIGDEV`: Enable the fake `ConfigDev` described above.
 * `DEBUG_MOUNTER`: In the `a4091.device` build, send the mounter's debug
   output to the serial port.
